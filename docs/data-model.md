@@ -1,8 +1,8 @@
-# Data Model & ER Diagram Architecture
+# Data Model & ER Diagram
 
 ## Overview
 
-The **End-to-End E-Commerce ETL & Analytics Pipeline** models transactions using a **Star Schema** dimensional architecture. The core transaction dataset is ingested from raw SQL Server tables (`Ecommerce_Raw_Data`), cleaned via Python Pandas, and loaded into an analytical fact table (`Table1` / `Ecommerce_Cleaned_Data`).
+This project structures cleaned e-commerce sales data using a **Star Schema** dimensional architecture. The raw dataset (`Ecommerce_Raw_Data`) is ingested, cleaned with Python Pandas, and stored in an analytical table (`Table1` / `Ecommerce_Cleaned_Data`) to make SQL querying and Power BI reporting fast and clear.
 
 ---
 

@@ -1,9 +1,7 @@
-# Data Quality & ETL Auditability Documentation
+# Data Quality & Cleaning Logic
 
 ## Overview
-Data quality is the cornerstone of reliable business reporting and analytics. In raw e-commerce transaction feeds, real-world data issues frequently occur—such as missing mandatory fields, invalid dates, unformatted customer demographics, negative fees, and duplicate orders.
-
-The **End-to-End E-Commerce ETL Pipeline** (`pipeline.py`) enforces strict automated validation rules to ensure that downstream SQL tables, Excel spreadsheets, and Power BI dashboards receive only high-integrity data.
+Clean data is essential for accurate analytics. Raw e-commerce transaction data often arrives with missing values, mixed date formats, unformatted text, negative costs, and duplicate orders. The Python ETL pipeline (`pipeline.py`) cleans and validates the dataset before it is exported for SQL analysis and Power BI reporting.
 
 ---
 

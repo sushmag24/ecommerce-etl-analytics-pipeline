@@ -1,6 +1,6 @@
 # E-Commerce Business Analytics Questions & Solutions
 
-This document outlines **10 core business questions** designed for executive decision-makers, operations managers, and sales teams. Each scenario includes the strategic business context, SQL query snippet, DAX measure, recommended Power BI visual type, and key actionable insights.
+This document outlines **10 key business analytics questions** for the e-commerce sales dataset. Each section includes the business context, SQL query, DAX measure, recommended Power BI visual, and practical takeaway.
 
 ---
 

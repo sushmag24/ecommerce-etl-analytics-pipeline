@@ -1,7 +1,7 @@
-# Power BI DAX Measures & Analytics Reference
+# Power BI DAX Measures
 
 ## Overview
-This document contains production-ready **DAX (Data Analysis Expressions)** measures formatted specifically for the Power BI report model (`Table1` / Cleaned Sales Data). These measures populate the visual cards, KPI blocks, charts, and matrices in `Ecommerce Sales Report.pbix`.
+This document lists the 16 **DAX (Data Analysis Expressions)** measures used in the Power BI report (`Ecommerce Sales Report.pbix`). These measures power the KPI cards, charts, and tables in the dashboard.
 
 ---
 
