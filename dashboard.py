@@ -337,16 +337,13 @@ with col_f:
     st.subheader("↩️ Top Return Reasons")
     returned = fdf[fdf["Status"] == "Returned"]
     if not returned.empty and "Reason" in returned.columns:
-        reasons = (
-            returned["Reason"].value_counts()
-            .reset_index()
-            .rename(columns={"index": "Reason", "count": "Count"})
-            .head(6)
-        )
+        reasons = returned["Reason"].value_counts().reset_index()
+        reasons.columns = ["Reason", "Count"]
+        reasons = reasons.head(6)
         fig_ret = px.bar(
-            reasons, x="count", y="Reason",
+            reasons, x="Count", y="Reason",
             orientation="h",
-            color="count",
+            color="Count",
             color_continuous_scale="Reds",
             template="plotly_white",
         )
